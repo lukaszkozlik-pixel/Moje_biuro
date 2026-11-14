@@ -1,0 +1,11 @@
+.idea/
+.venv/
+venv/
+*.json
+__pycache__/
+*.spec
+*.pyc
+moduly/dziennik/__pycache__/
+*.geany
+apka_moblie/
+
